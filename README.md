@@ -87,9 +87,9 @@ Shopify · Hydrogen · Storefront API · Shopify Apps · Extensions · Headless 
  
 ### 📚 Currently Learning
  
-Advanced Next.js → Frontend Architecture → Backend Development → API Design & Integrations → System Design → Shopify App Development → AI-Assisted Development
+Advanced Next.js → Frontend Architecture → Backend Development → API Design & Integrations → System Design → AI-Assisted Development
  
-I'm especially interested in what happens beyond the UI — data fetching, backend logic, integrations, deployment, and performance at scale.
+I'm strengthening my backend and architecture skills so I can build features that are reliable from database to UI. Right now that means API design, system design and Shopify app development.
  
 ---
  
@@ -102,5 +102,5 @@ I'm especially interested in what happens beyond the UI — data fetching, backe
 ---
  
 <p align="center">
-  <i>Building, learning, experimenting, and getting better one project at a time. 🚀</i>
+  <i>Thanks for stopping by. Let's build something useful together. 🤝</i>
 </p>
