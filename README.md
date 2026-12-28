@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm Khushbutara Shaikh 👋</h1>
  
-<h3 align="center">Frontend-Focused Full Stack Developer | Next.js · React · TypeScript · Shopify</h3>
+<h3 align="center">Full Stack Developer (frontend-focused) · Next.js · React · TypeScript · Shopify Hydrogen · Medusa</h3>
  
 <p align="center">
-I build fast, production-ready web applications — from headless e-commerce and Shopify storefronts to custom APIs and interactive product experiences.
+I build fast, responsive web apps and headless e-commerce storefronts, and I can take a feature from database to UI.
 </p>
 <p align="center">
-  <a href="https://linkedin.com/in/khushbutara-shekh-51645627a">
+  <a href="https://linkedin.com/in/khushbutara-shaikh-51645627a">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:khushbutarashekh3@gmail.com">
@@ -22,48 +22,29 @@ I build fast, production-ready web applications — from headless e-commerce and
 ---
  
 ### 👩‍💻 About Me
- 
-I'm a Full Stack Developer specializing in **Next.js, React, TypeScript, and Node.js**, with hands-on experience across frontend architecture, API integration, backend logic, and **headless / Shopify commerce**.
- 
-- ⚛️ Build scalable apps with **React, Next.js (App Router) & TypeScript**
-- 🛍️ Work with **Shopify, Hydrogen, Storefront & Admin APIs** for headless commerce
-- 🔌 Design and integrate **REST & GraphQL APIs** and third-party services
-- 💎 Develop headless jewellery platforms with **dynamic product configuration**
-- 🖥️ Build interactive product experiences, including **3D configurators**
-- ⚡ Focus on **performance, data fetching, and frontend architecture**
-- 🤖 Explore **AI-assisted development** and AI-powered developer workflows
-- 🌱 Currently deepening knowledge of **backend systems & scalable architecture**
+
+I'm a frontend-focused Full Stack Developer working with **React, Next.js, TypeScript and Node.js**. In just over a year, I've gone from intern to delivering client work, including **headless Shopify and Medusa storefronts** and a financial assessment platform I built independently.
+
+- ⚛️ Build responsive web apps with **React, Next.js and TypeScript**
+- 🛍️ Develop headless storefronts with **Shopify Hydrogen and Medusa**
+- 🔌 Integrate **REST and GraphQL APIs** and services such as **Razorpay**
+- 🗄️ Work with **Supabase, PostgreSQL, MongoDB and Prisma**
+- ⚡ Improve **page loading, CSS delivery and API response handling**
+- 🧪 Write end-to-end tests with **Playwright**
+- 🤝 Join client calls and explain technical decisions in plain language
+- 🤖 Use **AI tools** to move faster, and review everything I ship
+
+💼 **Open to full-time frontend / full stack roles**
+
 📫 **Reach me:** [khushbutarashekh3@gmail.com](mailto:khushbutarashekh3@gmail.com)
  
----
- 
-### 💼 Featured Work
- 
-> Some projects are proprietary — code isn't public, but here's what I built and solved.
- 
-**💎 Headless Jewellery E-commerce Platform**
-Built dynamic diamond/product pages with real-time diamond data (Nivoda API), ring & setting configuration logic, metal/gemstone selection, wishlist & cart sync, and 360° product visualization.
-`Next.js` `TypeScript` `Medusa` `Nivoda API`
- 
-**🛍️ Shopify / Hydrogen Storefront**
-Led a Hydrogen → React Router migration and built out product & collection architecture, cart logic, dynamic pricing, and checkout flows using the Shopify Storefront API — with a focus on PDP performance and analytics tracking.
-`Shopify` `Hydrogen` `Storefront API` `React`
- 
-**💍 3D Jewellery Configurator (POC)**
-Built an interactive jewellery customization tool letting users swap metals and gemstones and preview changes on a live 3D model, integrated directly into product pages.
-`Next.js` `TypeScript` `iJewel3D`
- 
-**📊 Financial Planning Dashboard**
-Built financial projection and goal-tracking logic, dashboard visualizations, freedom-age calculations, and dynamic PDF report generation.
-`Next.js` `TypeScript` `APIs`
- 
-**🧠 Interactive Questionnaire Platform**
-Built multi-step questionnaire flows with dynamic scoring, lead capture, CRM integration, Meta Pixel analytics, and automated PDF/email/WhatsApp workflows.
-`Next.js` `TypeScript` `APIs`
- 
-**🧩 Shopify Product Bundler (In Progress)**
-Exploring Shopify app development — product bundle logic, Prisma-backed database integration, webhooks, and admin interfaces.
-`Shopify` `React` `Node.js` `Prisma`
+Featured work
+<table> <tr> <td width="55%"><img src="./assets/projects.svg" width="100%" alt="FreedomCheckup, Jewellery Commerce, Enterprise Storefront and Research Store"></td> <td width="45%"> <h3><a href="https://freedomcheckup.com">FreedomCheckup</a></h3> <p>Financial assessment platform I built independently: scoring engine, authentication, dashboard, PDF reports and payments.</p> <p><sub>Next.js · TypeScript · Supabase · Razorpay · Vercel</sub></p> <p><a href="https://freedomcheckup.com">View project →</a></p> </td> </tr> </table>
+Selected work
+
+Client code is private, so here is what I built.
+
+<table> <tr> <td width="33%" valign="top"> <h3>Jewellery Commerce</h3> <p>Product configuration and personalization features, with end-to-end tests.</p> <p><sub>Next.js · TypeScript · Medusa · Playwright</sub></p> </td> <td width="33%" valign="top"> <h3>Enterprise Storefront</h3> <p>Product and collection features, advanced filtering and membership pricing.</p> <p><sub>Shopify Hydrogen · React · GraphQL</sub></p> </td> <td width="33%" valign="top"> <h3>Research E-commerce</h3> <p>Storefront in 5 languages, with country-specific price, tax and shipping fixes.</p> <p><sub>Next.js · TypeScript · Playwright</sub></p> </td> </tr> </table>
  
 ---
  
