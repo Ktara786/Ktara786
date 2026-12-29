@@ -67,22 +67,28 @@ Client code is private, so here is what I built.
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="36" title="Node.js"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="36" title="Express.js"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" width="36" title="Prisma"/>
+  <img src="https://cdn.simpleicons.org/graphql/E10098" width="36" title="GraphQL"/>
 </p>
 **E-commerce**
  
 <p align="left">
   <img src="https://cdn.simpleicons.org/shopify/7AB55C" width="36" title="Shopify"/>
-  <img src="https://cdn.simpleicons.org/graphql/E10098" width="36" title="GraphQL"/>
+  <img src="https://cdn.simpleicons.org/medusa/000000" width="36" title="Medusa.js"/>
+    
 </p>
 Shopify · Hydrogen · Storefront API · Shopify Apps · Extensions · Headless Commerce
  
 **Databases & Tools**
  
-<p align="left">
+  <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36" title="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="36" title="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="36" title="Supabase"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="36" title="PostgreSQL"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="36" title="Git"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="36" title="GitHub"/>
 </p>
+
 ---
  
 ### 📚 Currently Learning
@@ -94,11 +100,28 @@ I'm strengthening my backend and architecture skills so I can build features tha
 ---
  
 ### 📈 GitHub Stats
+
+<p align="center">
+  <!-- <img
+    src="https://github-readme-stats.vercel.app/api?username=ktara786&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true"
+    height="165"
+    alt="GitHub Stats"
+  /> -->
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ktara786&layout=compact&theme=transparent&hide_border=true"
+    height="165"
+    alt="Top Languages"
+  />
  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ktara786&show_icons=true&theme=transparent&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ktara786&layout=compact&theme=transparent&hide_border=true" height="165"/>
+  <a href="https://github.com/ktara786?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20My%20Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
 </p>
+ 
+</p>
+
+
 ---
  
 <p align="center">
