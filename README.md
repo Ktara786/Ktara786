@@ -39,7 +39,7 @@ I'm a frontend-focused Full Stack Developer working with **React, Next.js, TypeS
 📫 **Reach me:** [khushbutarashekh3@gmail.com](mailto:khushbutarashekh3@gmail.com)
  
 Featured work
-<table> <tr> <td width="55%"><img src="./assets/projects.svg" width="100%" alt="FreedomCheckup, Jewellery Commerce, Enterprise Storefront and Research Store"></td> <td width="45%"> <h3><a href="https://freedomcheckup.com">FreedomCheckup</a></h3> <p>Financial assessment platform I built independently: scoring engine, authentication, dashboard, PDF reports and payments.</p> <p><sub>Next.js · TypeScript · Supabase · Razorpay · Vercel</sub></p> <p><a href="https://freedomcheckup.com">View project →</a></p> </td> </tr> </table>
+<table> <tr> <td width="55%"><img src="./freedomcheckup-project.png" width="100%" alt="FreedomCheckup, Jewellery Commerce, Enterprise Storefront and Research Store"></td> <td width="45%"> <h3><a href="https://freedomcheckup.com">FreedomCheckup</a></h3> <p>Financial assessment platform I built independently: scoring engine, authentication, dashboard, PDF reports and payments.</p> <p><sub>Next.js · TypeScript · Supabase · Razorpay · Vercel</sub></p> <p><a href="https://freedomcheckup.com">View project →</a></p> </td> </tr> </table>
 Selected work
 
 Client code is private, so here is what I built.
