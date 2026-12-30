@@ -9,7 +9,7 @@ I build fast, responsive web apps and headless e-commerce storefronts, and I can
   <a href="https://linkedin.com/in/khushbutara-shaikh-51645627a">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:khushbutarashekh3@gmail.com">
+  <a href="mailto:khushbutara205@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
   <a href="https://www.leetcode.com/khushbutara">
